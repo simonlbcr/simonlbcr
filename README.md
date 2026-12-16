@@ -6,7 +6,7 @@ Currently working with the great team at [Crisp](https://crisp.chat), helping th
 
 On the side, I build tools:
 - [Turnout](https://heyturnout.com): connect Stripe and Livestorm and see in 2 minutes how your webinars affect retention, churn and activation, plus your core SaaS metrics out of the box.
-- Beken: a simple LinkedIn CRM for freelancers, solo founders and small agencies (currently building).
+- [Beken](https://beken.io): a simple LinkedIn CRM for freelancers, solo founders and small agencies (currently building).
 - [Radius](https://tryradius.io): a mobile first CRM for field representatives (never launched).
 
 
